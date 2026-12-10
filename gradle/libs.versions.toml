@@ -7,7 +7,7 @@ levelHeadered = { id = "net.octyl.level-headered", version.ref = "levelHeadered"
 
 [versions]
 ktlint = "1.8.0"
-ktlintGradle = "14.2.0"
+ktlintGradle = "15.0.1"
 levelHeadered = "0.1.2"
 indra = "4.1.0"
 configurate = "4.2.0"
